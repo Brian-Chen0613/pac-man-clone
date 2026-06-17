@@ -1,0 +1,675 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  height: 100vh;
+
+  margin: 0;
+
+  overflow: hidden;
+}
+
+.path {
+  /* background-color: black; */
+  width: 100%;
+  height: 10%;
+
+  border-top: 3px solid transparent;
+
+  background-origin: border-box;
+  background-clip: content-box, border-box;
+
+  position: relative;
+}
+
+.path-l {
+  background-image:
+    linear-gradient(black, black),
+    linear-gradient(
+      to right,
+      #6a11cb 0%,
+      #b621fe 30%,
+      #2575fc 70%,
+      #00f2fe 100%
+    );
+}
+
+.path-r {
+  background-image:
+    linear-gradient(black, black),
+    linear-gradient(to left, #6a11cb 0%, #b621fe 30%, #2575fc 70%, #00f2fe 100%);
+}
+
+.pac-man {
+  /* background-color: white; */
+  width: 60px;
+  height: 60px;
+
+  position: absolute;
+
+  z-index: 1;
+}
+
+.pac-man-l {
+  left: 0;
+  top: 50%;
+  transform: translate(-100%, -50%);
+}
+
+.pac-man-r {
+  right: 0;
+  top: 50%;
+  transform: translate(100%, -50%);
+}
+
+.pac-man-10 {
+  /* animation: name duration timing-function delay iteration-count direction fill-mode; */
+  animation: eating-l 10s linear 0s;
+}
+
+.pac-man-20 {
+  animation: eating-r 10s linear 10s;
+}
+
+.pac-man-30 {
+  animation: eating-l 10s linear 20s;
+}
+
+.pac-man-40 {
+  animation: eating-r 10s linear 30s;
+}
+
+.pac-man-50 {
+  animation: eating-l 10s linear 40s;
+}
+
+.pac-man-60 {
+  animation: eating-r 10s linear 40s;
+}
+
+.pac-man-70 {
+  animation: eating-l 10s linear 30s;
+}
+
+.pac-man-80 {
+  animation: eating-r 10s linear 20s;
+}
+
+.pac-man-90 {
+  animation: eating-l 10s linear 10s;
+}
+
+.pac-man-100 {
+  animation: eating-r 10s linear 0s;
+}
+
+.pac-man::before {
+  content: "";
+  background-color: black;
+  width: 10px;
+  height: 10px;
+  border: 5px solid white;
+
+  border-radius: 50%;
+
+  position: absolute;
+  left: 30%;
+  top: 5%;
+
+  z-index: 1;
+}
+
+.top {
+  background-color: yellow;
+  width: 60px;
+  height: 30px;
+  border-radius: 30px 30px 0 0;
+
+  transform-origin: bottom;
+  /* rotate: -45deg; */
+}
+
+.top-l {
+  animation: top-l 0.9s linear 0s infinite;
+}
+
+.top-r {
+  animation: top-r 0.9s linear 0s infinite;
+}
+
+.bot {
+  background-color: yellow;
+  width: 60px;
+  height: 30px;
+  border-radius: 0 0 30px 30px;
+
+  transform-origin: top;
+  /* rotate: 45deg; */
+}
+
+.bot-l {
+  animation: bot-l 0.9s linear 0s infinite;
+}
+
+.bot-r {
+  animation: bot-r 0.9s linear 0s infinite;
+}
+
+.dot-container {
+  /* background-color: aqua; */
+  width: 100%;
+  height: 10vh;
+
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  background-color: #ffb8ae;
+  border-radius: 50%;
+
+  animation: disapear 0.5s forwards;
+}
+
+.dot-10:nth-child(1) {
+  animation-delay: 0.7s;
+}
+
+.dot-10:nth-child(2) {
+  animation-delay: 1.6s;
+}
+
+.dot-10:nth-child(3) {
+  animation-delay: 2.5s;
+}
+
+.dot-10:nth-child(4) {
+  animation-delay: 3.4s;
+}
+
+.dot-10:nth-child(5) {
+  animation-delay: 4.3s;
+}
+
+.dot-10:nth-child(6) {
+  animation-delay: 5.2s;
+}
+
+.dot-10:nth-child(7) {
+  animation-delay: 6.1s;
+}
+
+.dot-10:nth-child(8) {
+  animation-delay: 7s;
+}
+
+.dot-10:nth-child(9) {
+  animation-delay: 7.9s;
+}
+
+.dot-10:nth-child(10) {
+  animation-delay: 8.8s;
+}
+
+/* ========================================================= */
+.dot-20:nth-child(1) {
+  animation-delay: 18.8s;
+}
+
+.dot-20:nth-child(2) {
+  animation-delay: 17.9s;
+}
+
+.dot-20:nth-child(3) {
+  animation-delay: 17s;
+}
+
+.dot-20:nth-child(4) {
+  animation-delay: 16.1s;
+}
+
+.dot-20:nth-child(5) {
+  animation-delay: 15.2s;
+}
+
+.dot-20:nth-child(6) {
+  animation-delay: 14.3s;
+}
+
+.dot-20:nth-child(7) {
+  animation-delay: 13.4s;
+}
+
+.dot-20:nth-child(8) {
+  animation-delay: 12.5s;
+}
+
+.dot-20:nth-child(9) {
+  animation-delay: 11.6s;
+}
+
+.dot-20:nth-child(10) {
+  animation-delay: 10.7s;
+}
+
+/* ============================================= */
+.dot-30:nth-child(1) {
+  animation-delay: 20.7s;
+}
+
+.dot-30:nth-child(2) {
+  animation-delay: 21.6s;
+}
+
+.dot-30:nth-child(3) {
+  animation-delay: 22.5s;
+}
+
+.dot-30:nth-child(4) {
+  animation-delay: 23.4s;
+}
+
+.dot-30:nth-child(5) {
+  animation-delay: 24.3s;
+}
+
+.dot-30:nth-child(6) {
+  animation-delay: 25.2s;
+}
+
+.dot-30:nth-child(7) {
+  animation-delay: 26s;
+}
+
+.dot-30:nth-child(8) {
+  animation-delay: 26.9s;
+}
+
+.dot-30:nth-child(9) {
+  animation-delay: 27.8s;
+}
+
+.dot-30:nth-child(10) {
+  animation-delay: 28.7s;
+}
+
+/* ===================================================== */
+.dot-40:nth-child(1) {
+  animation-delay: 38.7s;
+}
+
+.dot-40:nth-child(2) {
+  animation-delay: 37.8s;
+}
+
+.dot-40:nth-child(3) {
+  animation-delay: 36.9s;
+}
+
+.dot-40:nth-child(4) {
+  animation-delay: 36s;
+}
+
+.dot-40:nth-child(5) {
+  animation-delay: 35.2s;
+}
+
+.dot-40:nth-child(6) {
+  animation-delay: 34.3s;
+}
+
+.dot-40:nth-child(7) {
+  animation-delay: 33.4s;
+}
+
+.dot-40:nth-child(8) {
+  animation-delay: 32.5s;
+}
+
+.dot-40:nth-child(9) {
+  animation-delay: 31.6s;
+}
+
+.dot-40:nth-child(10) {
+  animation-delay: 30.7s;
+}
+
+/* ===================================================== */
+.dot-50:nth-child(1) {
+  animation-delay: 40.7s;
+}
+
+.dot-50:nth-child(2) {
+  animation-delay: 41.6s;
+}
+
+.dot-50:nth-child(3) {
+  animation-delay: 42.5s;
+}
+
+.dot-50:nth-child(4) {
+  animation-delay: 43.4s;
+}
+
+.dot-50:nth-child(5) {
+  animation-delay: 44.3s;
+}
+
+.dot-50:nth-child(6) {
+  animation-delay: 45.2s;
+}
+
+.dot-50:nth-child(7) {
+  animation-delay: 46s;
+}
+
+.dot-50:nth-child(8) {
+  animation-delay: 46.9s;
+}
+
+.dot-50:nth-child(9) {
+  animation-delay: 47.8s;
+}
+
+.dot-50:nth-child(10) {
+  animation-delay: 48.7s;
+}
+
+/* =========================================== */
+.dot-60:nth-child(1) {
+  animation-delay: 48.7s;
+}
+
+.dot-60:nth-child(2) {
+  animation-delay: 47.8s;
+}
+
+.dot-60:nth-child(3) {
+  animation-delay: 46.9s;
+}
+
+.dot-60:nth-child(4) {
+  animation-delay: 46s;
+}
+
+.dot-60:nth-child(5) {
+  animation-delay: 45.2s;
+}
+
+.dot-60:nth-child(6) {
+  animation-delay: 44.3s;
+}
+
+.dot-60:nth-child(7) {
+  animation-delay: 43.4s;
+}
+
+.dot-60:nth-child(8) {
+  animation-delay: 42.5s;
+}
+
+.dot-60:nth-child(9) {
+  animation-delay: 41.6s;
+}
+
+.dot-60:nth-child(10) {
+  animation-delay: 40.7s;
+}
+
+/* =============================================== */
+.dot-70:nth-child(1) {
+  animation-delay: 30.7s;
+}
+
+.dot-70:nth-child(2) {
+  animation-delay: 31.6s;
+}
+
+.dot-70:nth-child(3) {
+  animation-delay: 32.5s;
+}
+
+.dot-70:nth-child(4) {
+  animation-delay: 33.4s;
+}
+
+.dot-70:nth-child(5) {
+  animation-delay: 34.3s;
+}
+
+.dot-70:nth-child(6) {
+  animation-delay: 35.2s;
+}
+
+.dot-70:nth-child(7) {
+  animation-delay: 36s;
+}
+
+.dot-70:nth-child(8) {
+  animation-delay: 36.9s;
+}
+
+.dot-70:nth-child(9) {
+  animation-delay: 37.8s;
+}
+
+.dot-70:nth-child(10) {
+  animation-delay: 38.7s;
+}
+
+/* ============================================ */
+.dot-80:nth-child(1) {
+  animation-delay: 28.7s;
+}
+
+.dot-80:nth-child(2) {
+  animation-delay: 27.8s;
+}
+
+.dot-80:nth-child(3) {
+  animation-delay: 26.9s;
+}
+
+.dot-80:nth-child(4) {
+  animation-delay: 26s;
+}
+
+.dot-80:nth-child(5) {
+  animation-delay: 25.2s;
+}
+
+.dot-80:nth-child(6) {
+  animation-delay: 24.3s;
+}
+
+.dot-80:nth-child(7) {
+  animation-delay: 23.4s;
+}
+
+.dot-80:nth-child(8) {
+  animation-delay: 22.5s;
+}
+
+.dot-80:nth-child(9) {
+  animation-delay: 21.6s;
+}
+
+.dot-80:nth-child(10) {
+  animation-delay: 20.7s;
+}
+
+/* ========================================================= */
+.dot-90:nth-child(1) {
+  animation-delay: 10.7s;
+}
+
+.dot-90:nth-child(2) {
+  animation-delay: 11.6s;
+}
+
+.dot-90:nth-child(3) {
+  animation-delay: 12.5s;
+}
+
+.dot-90:nth-child(4) {
+  animation-delay: 13.4s;
+}
+
+.dot-90:nth-child(5) {
+  animation-delay: 14.3s;
+}
+
+.dot-90:nth-child(6) {
+  animation-delay: 15.2s;
+}
+
+.dot-90:nth-child(7) {
+  animation-delay: 16.1s;
+}
+
+.dot-90:nth-child(8) {
+  animation-delay: 17s;
+}
+
+.dot-90:nth-child(9) {
+  animation-delay: 17.9s;
+}
+
+.dot-90:nth-child(10) {
+  animation-delay: 18.8s;
+}
+
+/* ============================================= */
+.dot-100:nth-child(1) {
+  animation-delay: 8.8s;
+}
+
+.dot-100:nth-child(2) {
+  animation-delay: 7.9s;
+}
+
+.dot-100:nth-child(3) {
+  animation-delay: 7s;
+}
+
+.dot-100:nth-child(4) {
+  animation-delay: 6.1s;
+}
+
+.dot-100:nth-child(5) {
+  animation-delay: 5.2s;
+}
+
+.dot-100:nth-child(6) {
+  animation-delay: 4.3s;
+}
+
+.dot-100:nth-child(7) {
+  animation-delay: 3.4s;
+}
+
+.dot-100:nth-child(8) {
+  animation-delay: 2.5s;
+}
+
+.dot-100:nth-child(9) {
+  animation-delay: 1.6s;
+}
+
+.dot-100:nth-child(10) {
+  animation-delay: 0.7s;
+}
+
+@keyframes top-l {
+  0% {
+    rotate: 0deg;
+  }
+
+  50% {
+    rotate: -45deg;
+  }
+
+  100% {
+    rotate: 0deg;
+  }
+}
+
+@keyframes top-r {
+  0% {
+    rotate: 0deg;
+  }
+
+  50% {
+    rotate: 45deg;
+  }
+
+  100% {
+    rotate: 0deg;
+  }
+}
+
+@keyframes bot-l {
+  0% {
+    rotate: 0deg;
+  }
+
+  50% {
+    rotate: 45deg;
+  }
+
+  100% {
+    rotate: 0deg;
+  }
+}
+
+@keyframes bot-r {
+  0% {
+    rotate: 0deg;
+  }
+
+  50% {
+    rotate: -45deg;
+  }
+
+  100% {
+    rotate: 0deg;
+  }
+}
+
+@keyframes eating-l {
+  0% {
+    left: 0%;
+    top: 50%;
+    transform: translate(-100%, -50%);
+  }
+
+  100% {
+    left: 100%;
+    transform: translate(0, -50%);
+  }
+}
+
+@keyframes eating-r {
+  0% {
+    right: 0;
+    top: 50%;
+    transform: translate(100%, -50%);
+  }
+
+  100% {
+    right: 100%;
+    transform: translate(0, -50%);
+  }
+}
+
+@keyframes disapear {
+  to {
+    opacity: 0;
+    scale: 0;
+  }
+}
